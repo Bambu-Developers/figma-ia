@@ -12,6 +12,10 @@ const routes: Routes = [
             {
                 path: 'forgot-password',
                 loadComponent: () => import('@pages/auth/forgot-password-page/forgot-password-page'),
+            },
+            {
+                path: 'reset-password',
+                loadComponent: () => import('@pages/auth/reset-password-page/reset-password-page'),
             }
         ]
     }
