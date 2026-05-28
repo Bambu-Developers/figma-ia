@@ -8,6 +8,10 @@ const routes: Routes = [
             {
                 path: '',
                 loadComponent: () => import('@pages/auth/auth-page/auth-page'),
+            },
+            {
+                path: 'forgot-password',
+                loadComponent: () => import('@pages/auth/forgot-password-page/forgot-password-page'),
             }
         ]
     }
