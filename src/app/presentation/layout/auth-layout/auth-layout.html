@@ -1,3 +1,11 @@
-<p>auth-layout works!</p>
+<div class="relative min-h-screen w-full overflow-hidden bg-[#cfd8dc] font-['Nunito_Sans',sans-serif]">
+  <app-bg-lines class="pointer-events-none absolute bottom-[1px] left-[-2px] block h-[252px] w-[362px]" />
 
-<router-outlet></router-outlet>
+  <app-bg-lines class="pointer-events-none absolute top-[-1px] right-[-2px] block h-[252px] w-[362px] rotate-180" />
+
+  <main class="relative z-10 flex min-h-screen w-full items-center justify-center p-4">
+    <router-outlet />
+  </main>
+
+  <p class="absolute right-[55px] bottom-[49px] z-20 text-[18px] tracking-[0.09px] text-[#474747]">V. 1.1.1</p>
+</div>
