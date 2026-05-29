@@ -1,3 +1,16 @@
-<p>auth-layout works!</p>
+<div class="relative min-h-screen w-full overflow-hidden bg-backdrop font-sans">
+  <!-- Decorative artwork: top-right (mirrored) and bottom-left corners -->
+  <div class="pointer-events-none absolute right-0 top-0 rotate-180">
+    <app-bg-lines />
+  </div>
+  <div class="pointer-events-none absolute bottom-0 left-0">
+    <app-bg-lines />
+  </div>
 
-<router-outlet></router-outlet>
+  <!-- Page content (login card, forgot/reset password, ...) -->
+  <main class="relative z-10 flex min-h-screen items-center justify-center px-4 py-8">
+    <router-outlet />
+  </main>
+
+  <p class="absolute bottom-[49px] right-[55px] text-caption text-muted">V. 1.1.1</p>
+</div>

@@ -1,0 +1,1 @@
+- [Auth UI conventions](project-auth-conventions.md) — card structure, BgLines component, logo paths, theme tokens, OnPush form-validity signal pattern, inline values needing tokenization

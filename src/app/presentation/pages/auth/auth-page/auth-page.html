@@ -1,1 +1,98 @@
-<p>auth-page works!</p>
+<form
+  [formGroup]="form"
+  (ngSubmit)="onSubmit()"
+  class="flex w-full max-w-card flex-col items-center gap-6 rounded-lg bg-white px-6 py-4 font-sans shadow-card"
+>
+  <!-- Logo -->
+  <div class="relative h-[76px] w-[194px] shrink-0" role="img" aria-label="er — Admin BCB">
+    <div class="absolute contents inset-[0_10.7%_1.54%_-0.04%]">
+      <div class="absolute inset-[32.36%_10.7%_1.54%_47.61%]">
+        <img alt="" aria-hidden="true" class="absolute inset-0 block size-full max-w-none" src="/assets/auth/logo/g81.svg" />
+      </div>
+      <div class="absolute contents inset-[0_51.6%_1.66%_-0.04%]">
+        <div class="absolute inset-[32.02%_51.6%_57.93%_27.31%]">
+          <img alt="" aria-hidden="true" class="absolute inset-0 block size-full max-w-none" src="/assets/auth/logo/g82.svg" />
+        </div>
+        <div class="absolute inset-[0_67.45%_1.66%_-0.04%]">
+          <img alt="" aria-hidden="true" class="absolute inset-0 block size-full max-w-none" src="/assets/auth/logo/g83.svg" />
+        </div>
+        <div class="absolute inset-[48.2%_62.35%_41.72%_24.23%]">
+          <img alt="" aria-hidden="true" class="absolute inset-0 block size-full max-w-none" src="/assets/auth/logo/t681.svg" />
+        </div>
+      </div>
+    </div>
+    <div class="absolute inset-[17.5%_0.49%_69.37%_94.41%]">
+      <img alt="" aria-hidden="true" class="absolute inset-0 block size-full max-w-none" src="/assets/auth/logo/g87.svg" />
+    </div>
+  </div>
+
+  <!-- Heading -->
+  <div class="flex flex-col items-center gap-4 text-center">
+    <h1 class="text-heading font-bold text-primary">Bienvenido al CMS</h1>
+    <p class="text-body font-medium text-muted">
+      Ingresa tu correo electrónico y contraseña
+    </p>
+  </div>
+
+  <!-- Inputs -->
+  <div class="flex w-full flex-col items-center gap-4">
+    <div class="flex w-full flex-col gap-8">
+      <!-- Email -->
+      <div class="w-full">
+        <label class="sr-only" for="email">Correo electrónico</label>
+        <input
+          id="email"
+          type="email"
+          formControlName="email"
+          autocomplete="email"
+          placeholder="Correo electrónico"
+          class="h-12 w-full rounded-sm border border-outline bg-white px-3 text-body text-field placeholder:text-field focus:outline-none focus-visible:border-primary focus-visible:ring-1 focus-visible:ring-primary"
+        />
+      </div>
+
+      <!-- Password -->
+      <div class="relative w-full">
+        <label class="sr-only" for="password">Contraseña</label>
+        <input
+          id="password"
+          [type]="showPassword() ? 'text' : 'password'"
+          formControlName="password"
+          autocomplete="current-password"
+          placeholder="Contraseña"
+          class="h-12 w-full rounded-sm border border-outline bg-white pl-3 pr-12 text-body text-field placeholder:text-field focus:outline-none focus-visible:border-primary focus-visible:ring-1 focus-visible:ring-primary"
+        />
+        <button
+          type="button"
+          (click)="togglePassword()"
+          [attr.aria-label]="showPassword() ? 'Ocultar contraseña' : 'Mostrar contraseña'"
+          [attr.aria-pressed]="showPassword()"
+          class="absolute right-1 top-1/2 flex size-10 -translate-y-1/2 items-center justify-center rounded-full text-field focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+        >
+          <img alt="" aria-hidden="true" class="size-6" src="/assets/auth/icons/eye.svg" />
+        </button>
+      </div>
+    </div>
+
+    <!-- Forgot password -->
+    <a
+      [routerLink]="['/forgot-password']"
+      class="flex items-center justify-center rounded-sm p-4 text-body font-bold text-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+    >
+      Restablecer contraseña
+    </a>
+  </div>
+
+  <!-- Submit -->
+  <button
+    type="submit"
+    [disabled]="form.invalid"
+    [class]="
+      form.valid
+        ? 'bg-primary hover:bg-primary-hover cursor-pointer'
+        : 'bg-disabled cursor-not-allowed'
+    "
+    class="flex w-full items-center justify-center rounded-sm p-4 text-body font-bold text-white transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary"
+  >
+    Iniciar sesión
+  </button>
+</form>

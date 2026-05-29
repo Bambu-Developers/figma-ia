@@ -6,6 +6,12 @@
       "sourceType": "github",
       "skillPath": "angular-developer/SKILL.md",
       "computedHash": "36f7f57e1485c994de62eae5b00f54c12f81d1d16661afa6d3c214dd9bcf7269"
+    },
+    "tailwind-v4": {
+      "source": "existential-birds/beagle",
+      "sourceType": "github",
+      "skillPath": "plugins/beagle-react/skills/tailwind-v4/SKILL.md",
+      "computedHash": "0ca68c159f03933cedc4063f60b27a508562e54c237d858fe3047aab8bcb7b59"
     }
   }
 }

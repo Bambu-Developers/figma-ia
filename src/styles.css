@@ -1,3 +1,40 @@
 /* You can add global styles to this file, and also import other style files */
 
 @import 'tailwindcss';
+
+/*
+ * Design tokens — single source of truth for the auth UI.
+ * Add/adjust values here instead of hardcoding colors or sizes in templates.
+ * Tailwind v4 turns each token into utilities (e.g. `--color-primary` -> bg-primary,
+ * text-primary, border-primary, ring-primary).
+ */
+@theme {
+  /* Typeface */
+  --font-sans: 'Nunito Sans', sans-serif;
+
+  /* Brand & semantic colors */
+  --color-primary: #01427e;
+  --color-primary-hover: #01356a;
+  --color-backdrop: #cfd8dc;
+  --color-muted: #474747;
+  --color-field: #49454f;
+  --color-outline: #e3e2e3;
+  --color-disabled: #d3d3d3;
+  --color-error: #b3261e;
+
+  /* Typographic scale (size + intrinsic letter-spacing) */
+  --text-heading: 24px;
+  --text-heading--letter-spacing: 0.12px;
+  --text-body: 16px;
+  --text-body--letter-spacing: 0.08px;
+  --text-caption: 18px;
+  --text-caption--letter-spacing: 0.09px;
+  --text-btn-sm: 14px;
+  --text-btn-sm--letter-spacing: 0.07px;
+
+  /* Card max width */
+  --container-card: 436px;
+
+  /* Elevation */
+  --shadow-card: 0 4px 4px rgb(101 88 245 / 0.3);
+}
